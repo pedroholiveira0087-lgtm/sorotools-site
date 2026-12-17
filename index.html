@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sorotools Representações | Sorocaba</title>
+  <meta name="description" content="Sorotools Representações: representação comercial industrial em Sorocaba. Ferramentas de corte, fresas, alargadores e soluções de usinagem.">
+  <meta name="theme-color" content="#080808">
+  <style>
+    :root{--bg:#080808;--panel:#141414;--line:#292929;--orange:#ee7a1f;--text:#fff;--muted:#b6b6b6}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:16px/1.55 Arial,sans-serif;background:var(--bg);color:var(--text)}
+    a{color:inherit}.wrap{max-width:1160px;margin:auto;padding:0 24px}
+    header{position:fixed;z-index:20;left:0;right:0;top:0;background:#080808f2;border-bottom:1px solid var(--line)}
+    nav{height:78px;display:flex;align-items:center;justify-content:space-between}.logo{font-weight:900;font-size:24px;text-decoration:none}.logo b{color:var(--orange)}
+    nav ul{display:flex;gap:24px;list-style:none;margin:0;padding:0}nav a{text-decoration:none}nav a:hover{color:var(--orange)}
+    .menu{display:none;border:0;background:none;color:white;font-size:28px}
+    section{padding:92px 0}.hero{min-height:720px;display:flex;align-items:center;padding-top:125px;background:radial-gradient(circle at 75% 50%,#a94c1428,transparent 34%)}
+    .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:50px;align-items:center}
+    h1,h2,h3{margin:0;line-height:1.05}h1{font-size:72px;max-width:650px}h2{font-size:48px}h2:after{content:"";display:block;width:58px;height:4px;background:var(--orange);margin-top:14px}
+    h3{font-size:22px}.hero p,.lead{color:var(--muted);font-size:18px}.hero p{max-width:650px;margin:24px 0}
+    .gear{width:min(420px,100%);aspect-ratio:1;border:26px solid #a4a8ad;border-radius:50%;margin:auto;position:relative;box-shadow:0 0 80px #ee7a1f25,inset 0 0 40px #000}
+    .gear:before,.gear:after{content:"";position:absolute;border-radius:50%;inset:22%;border:18px solid var(--orange)}.gear:after{inset:40%;border:12px solid #ddd;background:#111}
+    .actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-block;padding:13px 22px;border:2px solid var(--orange);text-decoration:none;font-weight:bold}.primary{background:var(--orange)}.secondary{background:transparent}
+    .alt{background:#101010}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}.card{border:1px solid var(--line);border-top:4px solid #3a3a3a;padding:28px;background:var(--panel)}.card:hover{border-top-color:var(--orange)}.card p{color:var(--muted)}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:60px}.values{border-top:1px solid var(--line)}.value{padding:15px 18px;border-left:4px solid var(--orange);border-bottom:1px solid var(--line)}.value strong{display:block}.value span{color:var(--muted)}
+    .brands{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:38px}.brand{min-height:150px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:white;text-align:center;font-size:28px;font-weight:900;text-decoration:none}
+    .diff{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:38px}.diff div{background:var(--bg);padding:26px}.diff p{color:var(--muted)}
+    .contact{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;margin-top:38px}.info div{margin-bottom:18px}.info b{color:var(--orange);display:block}
+    form{display:grid;gap:14px;border:1px solid var(--line);border-top:4px solid var(--orange);background:var(--panel);padding:24px}.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    label{display:grid;gap:6px;font-weight:bold}input,textarea{width:100%;padding:12px;background:#0b0b0b;border:1px solid #3a3a3a;color:white;font:inherit}textarea{min-height:120px}
+    button.btn{color:white;cursor:pointer}.message{min-height:24px;color:#70d89d}
+    footer{border-top:1px solid var(--line);padding:44px 0;color:var(--muted)}footer .wrap{display:flex;justify-content:space-between;gap:30px}footer a{text-decoration:none}
+    .wa{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25d366;color:white;display:grid;place-items:center;text-decoration:none;font-weight:bold;z-index:30}
+    @media(max-width:900px){nav ul{display:none;position:absolute;top:78px;left:0;right:0;background:#080808;padding:16px 24px}nav ul.open{display:grid}.menu{display:block}.hero-grid,.about,.contact{grid-template-columns:1fr}.hero{min-height:auto}.gear{max-width:280px}.grid,.diff{grid-template-columns:1fr}.brands{grid-template-columns:1fr}h1{font-size:48px}}
+  </style>
+</head>
+<body>
+<header><nav class="wrap"><a class="logo" href="#inicio">SORO<b>TOOLS</b></a><button class="menu" id="menu" aria-label="Abrir menu">☰</button><ul id="nav"><li><a href="#inicio">Início</a></li><li><a href="#quem-somos">Quem somos</a></li><li><a href="#solucoes">Soluções</a></li><li><a href="#marcas">Marcas</a></li><li><a href="#contato">Contato</a></li></ul></nav></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-grid"><div><h1>Conectando a indústria às melhores soluções.</h1><p>A Sorotools aproxima indústrias e fabricantes, oferecendo soluções comerciais especializadas para o setor industrial.</p><div class="actions"><a class="btn primary" href="#solucoes">Conheça nossas soluções</a><a class="btn secondary" href="#contato">Fale com um especialista</a></div></div><div class="gear" aria-label="Engrenagem industrial"></div></div></section>
+<section id="quem-somos"><div class="wrap about"><div><h2>Quem somos</h2><p class="lead">Empresa de representação comercial industrial de Sorocaba (SP), comprometida com qualidade, eficiência e relacionamento comercial. Conectamos fabricantes, fornecedores e empresas consumidoras do setor industrial.</p></div><div class="values"><div class="value"><strong>Atendimento personalizado</strong><span>Cada indústria tem uma necessidade.</span></div><div class="value"><strong>Compromisso com o cliente</strong><span>Acompanhamento do primeiro contato ao pós-venda.</span></div><div class="value"><strong>Agilidade comercial</strong><span>Respostas rápidas para decisões ágeis.</span></div><div class="value"><strong>Conhecimento industrial</strong><span>Experiência com usinagem, corte e produção.</span></div></div></div></section>
+<section class="alt" id="solucoes"><div class="wrap"><h2>Nossas soluções</h2><div class="grid">
+<article class="card"><h3>Ferramentas de corte</h3><p>Ferramentas para corte industrial com precisão e desempenho consistente.</p></article>
+<article class="card"><h3>Fresas</h3><p>Soluções para desbaste e acabamento em diferentes materiais.</p></article>
+<article class="card"><h3>Alargadores</h3><p>Alargadores manuais e para máquinas, com repetibilidade e acabamento.</p></article>
+<article class="card"><h3>Usinagem</h3><p>Soluções para torneamento, furação, fresamento e acabamento.</p></article>
+<article class="card"><h3>Ferramentas especiais</h3><p>Soluções específicas para aplicações que fogem do catálogo padrão.</p></article>
+<article class="card"><h3>Setor metalúrgico</h3><p>Conexão entre fabricantes e empresas que transformam metal.</p></article>
+</div></div></section>
+<section id="marcas"><div class="wrap"><h2>Marcas representadas</h2><p class="lead">Fabricantes parceiros da Sorotools.</p><div class="brands">
+<a class="brand" href="https://www.hurth-infer.com.br/" target="_blank" rel="noopener" style="background:#f4f4f4;color:#c51d25">HURTH INFER</a>
+<a class="brand" href="https://grupoindaco.com.br" target="_blank" rel="noopener" style="background:#00786e">INDACO</a>
+<a class="brand" href="https://www.fkl.com.br" target="_blank" rel="noopener" style="background:#23305d">FKL PRENSAS</a>
+<a class="brand" href="https://www.tsadobrasil.com.br" target="_blank" rel="noopener" style="background:#0026a3">TSA</a>
+</div></div></section>
+<section class="alt"><div class="wrap"><h2>Nossos diferenciais</h2><div class="diff"><div><h3>Atendimento próximo</h3><p>Contato direto e atendimento personalizado.</p></div><div><h3>Agilidade na cotação</h3><p>Resposta rápida para avançar no projeto.</p></div><div><h3>Suporte especializado</h3><p>Acompanhamento antes e depois da compra.</p></div><div><h3>Relacionamento longo prazo</h3><p>Parcerias construídas com transparência.</p></div><div><h3>Fábrica e indústria</h3><p>Ponte direta entre quem fabrica e quem usa.</p></div><div><h3>Qualidade</h3><p>Compromisso com resultados consistentes.</p></div></div></div></section>
+<section id="contato"><div class="wrap"><h2>Contato</h2><div class="contact"><div class="info"><div><b>Telefone e WhatsApp</b><a href="tel:+5515974019253">(15) 97401-9253</a></div><div><b>E-mail</b><a href="mailto:comercial@sorotools.com.br">comercial@sorotools.com.br</a></div><div><b>Endereço</b><span>R. Duque de Caxias, 194 – Vila Leão<br>Sorocaba – SP, 18040-425</span></div><div><b>Instagram</b><a href="https://www.instagram.com/sorotools/" target="_blank">@sorotools</a></div></div>
+<form id="form"><div class="row"><label>Nome<input name="nome" required></label><label>Empresa<input name="empresa"></label></div><div class="row"><label>Telefone<input name="telefone" required></label><label>E-mail<input name="email" type="email" required></label></div><label>Assunto<input name="assunto" required></label><label>Mensagem<textarea name="mensagem" required></textarea></label><div class="message" id="message"></div><button class="btn primary" type="submit">Solicitar orçamento</button></form></div></div></section>
+</main>
+<footer><div class="wrap"><strong>SOROTOOLS</strong><span>© <span id="year"></span> Sorotools Representações</span></div></footer>
+<a class="wa" href="https://wa.me/5515974019253?text=Ol%C3%A1!%20Conheci%20a%20Sorotools%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" aria-label="WhatsApp">W</a>
+<script>
+document.getElementById("year").textContent=new Date().getFullYear();
+const menu=document.getElementById("menu"),nav=document.getElementById("nav");
+menu.onclick=()=>nav.classList.toggle("open");
+document.getElementById("form").onsubmit=e=>{e.preventDefault();const f=new FormData(e.target),subject=encodeURIComponent(f.get("assunto")),body=encodeURIComponent(`Nome: ${f.get("nome")}\nEmpresa: ${f.get("empresa")}\nTelefone: ${f.get("telefone")}\nE-mail: ${f.get("email")}\n\n${f.get("mensagem")}`);location.href=`mailto:comercial@sorotools.com.br?subject=${subject}&body=${body}`};
+</script>
+</body>
+</html>
